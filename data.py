@@ -1,5 +1,5 @@
 BASE_URL = 'https://demoqa.com/'
-TEXT_BOX = BASE_URL + 'text-box/'
+TEXT_BOX_URL = BASE_URL + 'text-box/'
 
 DEMOQA_TITLE_ON_MAIN_PAGE = "demosite"
 CADS_NUMBER_IS_SIX = 6
