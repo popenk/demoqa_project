@@ -42,3 +42,4 @@ def get_current_address(self):
 
 def get_permanent_address(self):
     return self.get_text(TextBoxPage.PERMANENT_ADDRESS)
+    
