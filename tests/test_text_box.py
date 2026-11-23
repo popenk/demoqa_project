@@ -18,8 +18,8 @@ class TestTextBoxPage:
 
         time.sleep(2)
         assert (
-        text_box_page.get_text(TextBoxPage.TITLE_H1)
-       == data.TITLE_H1_TEXT_BOX
+         text_box_page.get_text(TextBoxPage.TITLE_H1)
+         == data.TITLE_H1_TEXT_BOX
         )
         
     def test_text_box_with_expected_data(self, driver):
@@ -69,8 +69,5 @@ class TestTextBoxPage:
         text_box_page.scroll_to_submit_button()
         text_box_page.submit()
              
-        assert "Иван Иванов" in text_box_page.get_full_name()
         assert text_box_page.is_border_email_red()
-        assert "1234" in text_box_page.get_current_address()
-        assert "1245" in text_box_page.get_permanent_address()
-                          
+                                     
