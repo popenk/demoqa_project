@@ -53,7 +53,7 @@ class BasePage(ABC):
         return element
 
     def find_element_with_visible(self, locator):
-        self.wait_visibility_of_element_locator(locator)
+        self.wait_visibility_of_element_located(locator)
         element = self.driver.find_element(*locator)
         return element
     

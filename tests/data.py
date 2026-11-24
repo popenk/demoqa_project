@@ -5,3 +5,4 @@ DEMOQA_TITLE_ON_MAIN_PAGE = "demosite"
 CADS_NUMBER_IS_SIX = 6
 
 TITLE_H1_TEXT_BOX = "Text Box"
+
