@@ -9,3 +9,4 @@ class MainPage(BasePage):
     def get_cards_number_on_page(self):
         cards = self.driver.find_elements(*MainPage.CARDS)
         return len(cards)
+    

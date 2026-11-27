@@ -1,4 +1,4 @@
-import tests.data as data
+import data
 from pages.main_page import MainPage
 
 
